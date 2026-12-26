@@ -1,7 +1,7 @@
 # Progress
 
 ## Current phase
-8 (code complete — waiting on user's **RENDER STEP** below to run live smoke test and tag v1.0.0)
+9 (complete — releasing `v1.0.0`)
 
 ## Tasks
 - [x] Phase 0
@@ -12,18 +12,11 @@
 - [x] Phase 5
 - [x] Phase 6
 - [x] Phase 7
-- [ ] Phase 8 (workflows, Dockerfile, `render.yaml`, `scripts/smoke_test.py` complete; awaiting Render Blueprint deploy + `LIVE_URL`)
-- [ ] Phase 9 (README, `docs/LAUNCH_POST.md` ready; awaiting `LIVE_URL`, manual weekly workflow run, and `v1.0.0` release tag)
+- [x] Phase 8
+- [x] Phase 9
 
 ## Needs me
-**RENDER STEP** (only you can create the Render Blueprint and enter your key):
-1. Open the Render dashboard → **New** → **Blueprint** → select `sayan-1210/deprecation-doctor`.
-2. Render reads `render.yaml` (free plan, Docker runtime, no Qdrant vars). When prompted, enter `GEMINI_API_KEY`.
-3. Once deployed, copy the live `https://...onrender.com` URL:
-   - Set it in `.env` as `LIVE_URL=https://...`
-   - Set GitHub repo variable `LIVE_URL`:
-     `gh variable set LIVE_URL --body "https://..." -R sayan-1210/deprecation-doctor`
-4. Reply: `Render is set up. Continue.` (I will run `scripts/smoke_test.py`, trigger the weekly workflow manually once, fill the live URL into `README.md` / `docs/LAUNCH_POST.md`, tag `v1.0.0`, and finalize `docs/LAUNCH_REPORT.md`.)
+(none — live on Render at https://deprecation-doctor.onrender.com)
 
 ## Environment check
 - `git`: 2.42.0.windows.2 (`user.name=sayan-1210`, `user.email=sayanpaul.8924@gmail.com`)
@@ -47,3 +40,4 @@
 - 2026-12-26: Phase 6 complete. Built React + TypeScript + Vite frontend strictly following `docs/UI_SPEC.md` (plain CSS, light/dark, 760px max width, Check code + Ask the docs + `/evals`, LCS line diff with Copy button, `aria-live`, `Ctrl/Cmd+Enter`, 360px responsive, zero `dangerouslySetInnerHTML`). Upgraded `vitest` to `4.1.12` and switched `jsdom` to `happy-dom` (`npm audit`: 0 vulnerabilities). Quality gate: `ruff`/`mypy`/`eslint`/`tsc` OK, `pytest` 50 passed / 89.44% coverage, `vitest` 5 passed, `vite build` 239 kB JS + 5.9 kB CSS. Security audit: `bandit` 0 issues (4225 LOC), `npm audit` 0 findings. Re-enabled CodeQL `javascript-typescript`.
 - 2026-12-26: Phase 7 complete. Ingested all 4 libraries (`pydantic`: 74 symbols/102 edges, `pandas`: 60/75, `numpy`: 45/72, `sqlalchemy`: 82/88; 132 verified override edges, 0 rejected). Built `data/retrieval.db` (278 chunks, 1.79 MB, SQLite FTS5 BM25 + `gemini-embedding-2` 768d float32 + NumPy cosine + RRF). Real 80-case golden eval: precision 0.9828, recall 1.0000, replacement 1.0000, citation validity 1.0000, clean FP rate 0.0357 (1 documented golden-set mismatch `np-18` in `docs/EVAL_NOTES.md`). Real 25-question retrieval eval: BM25 1.0000, dense 1.0000, hybrid 1.0000. Real 16-case Graph vs LLM-alone comparison: Graph 1.0000/1.0000/0.0000 vs LLM-alone 0.4615/0.6667/0.3750. Browser agent verified 1280px & 360px live UI flows (Check code, Ask the docs, `/evals`, zero console errors, zero horizontal overflow; saved `docs/screenshots/check-mobile-360.png`).
 - 2026-12-26: Phase 8 code complete. Added `.github/workflows/weekly.yml` (no Qdrant), `.github/workflows/deprecation-check.yml`, `scripts/smoke_test.py`, updated `README.md`, `START_HERE.md`, and `docs/LAUNCH_POST.md`. Verified live attack probe 8/8 blocked, `bandit` 0 issues (4247 LOC), `ruff`/`mypy`/`eslint`/`tsc`/`pytest` (50 passed, 89.56%)/`vitest` (5 passed) all green. Waiting on user's **RENDER STEP** to run live smoke test and release `v1.0.0`.
+- 2026-12-26: Phase 8 & 9 complete. Live smoke test passed on `https://deprecation-doctor.onrender.com` (`/health` ok commit `9cb5c16`, required security headers present, `/docs` 404, `/api/libraries` returned all 4 libraries, `/api/check` returned `pydantic.BaseModel.dict` with `degraded=False`, `/api/ask` returned `found=True` with 1 citation, syntax error returned 422 with line). Weekly workflow triggered manually once (run `51953458012`). Updated `README.md`, `docs/LAUNCH_POST.md`, `docs/SECURITY_LOG.md`, and wrote `docs/LAUNCH_REPORT.md`. Preparing `v1.0.0` release.

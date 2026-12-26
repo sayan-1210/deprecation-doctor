@@ -5,7 +5,7 @@
 [![CI](https://github.com/sayan-1210/deprecation-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/sayan-1210/deprecation-doctor/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**Live demo:** *Pending Render Blueprint setup* (see `docs/PROGRESS.md` → **Needs me**; free Render instances sleep after 15 minutes, so the first load can take about a minute).
+**Live demo:** [https://deprecation-doctor.onrender.com](https://deprecation-doctor.onrender.com) (free server: first load can take about a minute)
 
 ![Deprecation Doctor mobile view showing verified diff](docs/screenshots/check-mobile-360.png)
 

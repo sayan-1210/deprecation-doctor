@@ -9,6 +9,6 @@ I built **Deprecation Doctor**, a small open-source web app and CI reviewer that
 - Includes an offline PR reviewer (`python -m app.cli check`) that uses no LLM and no secrets.
 
 Code: https://github.com/sayan-1210/deprecation-doctor
-Live demo: `<add LIVE_URL after Render Blueprint setup>`
+Live demo: https://deprecation-doctor.onrender.com
 
 Feedback and PRs for more libraries or verified overrides are welcome!
