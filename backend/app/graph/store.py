@@ -6,7 +6,6 @@ import sqlite3
 from collections.abc import Sequence
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Literal
 
 from app.analyzer.models import ResolvedSymbol
 from app.graph.models import ApiStatus, ConfirmedStatus, EdgeType, GraphEdge
@@ -299,6 +298,3 @@ def _build_finding(
 def create_graph_schema(conn: sqlite3.Connection) -> None:
     """Initialize graph schema tables and indexes on a writable ingestion connection."""
     conn.executescript(GRAPH_SCHEMA_SQL)
-
-
-SeverityFilter = Literal["removed", "deprecated", "legacy"]

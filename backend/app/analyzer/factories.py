@@ -110,11 +110,3 @@ PYDANTIC_BASE_MODELS: frozenset[str] = frozenset(
         "pydantic.generics.GenericModel",
     }
 )
-
-KNOWN_CONSTRUCTORS: dict[str, str] = {
-    "BaseModel": "pydantic.BaseModel",
-    "DataFrame": "pandas.DataFrame",
-    "Series": "pandas.Series",
-    "Session": "sqlalchemy.orm.Session",
-    "Engine": "sqlalchemy.Engine",
-}

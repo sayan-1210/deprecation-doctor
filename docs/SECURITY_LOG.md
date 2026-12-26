@@ -46,7 +46,7 @@ Entries are appended after every roadmap phase, before every release, and after 
 
 ## Phase 7 & 8 (2026-12-26)
 - **Tools run:** `gitleaks git --pre-commit --staged`, `bandit -r backend/app ingest -c pyproject.toml`, `pip-audit`, `npm audit --audit-level=high`, live production attack probe (oversized 70 KB body -> 413, deeply nested code -> 400, invalid library -> 400, script tag -> text only, prompt injection -> ignored, fake `AIza...` key -> redacted, rapid repeated requests with spoofed `X-Forwarded-For` -> 429, `/docs` -> 404).
-- **Skipped (not yet applicable):** live Render `LIVE_URL` smoke test (waiting for user's Render Blueprint step in `docs/PROGRESS.md`), local Docker/Trivy (runs cleanly in GitHub Actions CI).
+- **Skipped (not yet applicable):** live Render `LIVE_URL` smoke test (run in Phase 9 below), local Docker/Trivy (runs in GitHub Actions CI).
 - **Findings:** no findings from these checks (4247 LOC scanned by bandit; 0 issues; `npm audit` 0 vulnerabilities; live attack probe passed 8/8 checks). Qdrant reference audit confirmed zero Qdrant usage in code, env files, `render.yaml`, or workflows.
 
 ## Phase 9 Release Audit (2026-12-26)
