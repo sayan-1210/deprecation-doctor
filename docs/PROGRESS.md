@@ -1,7 +1,7 @@
 # Progress
 
 ## Current phase
-4 (complete — next: Phase 5 FastAPI, LLM, verifier, security tests)
+5 (complete — next: Phase 6 React frontend and accessibility checks)
 
 ## Tasks
 - [x] Phase 0
@@ -9,7 +9,7 @@
 - [x] Phase 2
 - [x] Phase 3
 - [x] Phase 4
-- [ ] Phase 5
+- [x] Phase 5
 - [ ] Phase 6
 - [ ] Phase 7
 - [ ] Phase 8
@@ -36,3 +36,4 @@
 - 2026-12-26: Phase 2 complete. Built read-only `GraphStore`, `python -m app.cli check`, and offline `ingest/` pipeline (allowlist, safe wheel downloader, AST source markers, Griffe static diff, HTML-to-Markdown doc fetcher, verbatim quote verifier, atomic merge). Ingested Pydantic: 74 symbols, 102 edges (50 verified override edges, 0 rejected, 730 raw static wheel facts). All Pydantic seed cases detected by CLI. Quality gate: `ruff` OK, `mypy --strict` OK (16 files), `pytest` 30 passed / 93.87% coverage (`store.py` 94%). Security audit: `bandit` 0 issues (2680 LOC).
 - 2026-12-26: Phase 3 complete. Added 20 verified Pydantic golden cases (15 dev, 5 held_out) in `evals/golden.jsonl` and `evals/runner.py`. Real Pydantic eval scores: precision 1.0000, recall 1.0000, replacement 1.0000, citation validity 1.0000, clean FP rate 0.0000 (saved to `evals/results/latest.json`). Added key-free eval gate to CI. Quality gate: `ruff` OK, `mypy --strict` OK, `pytest` 31 passed / 94.44% coverage. Security audit: `bandit` 0 issues.
 - 2026-12-26: Phase 4 complete. Replaced Qdrant with read-only SQLite FTS5 BM25 + L2-normalized `float32` Gemini embeddings (`gemini-embedding-2`, 768 dims) + NumPy cosine similarity + RRF fusion in `data/retrieval.db` (33 Pydantic chunks, 268.0 KB). Fixed `gemini-embedding-2` batch API quirk (wrap each string in `types.Content`). Real Pydantic retrieval eval (7 questions): BM25 hit@5 0.8571, dense hit@5 1.0000, hybrid hit@5 1.0000. Quality gate: `ruff` OK, `mypy --strict` OK (18 files), `pytest` 33 passed / 90.81% coverage (`retrieval/store.py` 90%). Security audit: `bandit` 0 issues (3279 LOC).
+- 2026-12-26: Phase 5 complete. Built FastAPI endpoints (`/api/check`, `/api/ask`, `/api/libraries`, `/api/evals`, `/health`), secret redaction, LRU cache, rate limiter (5/min, 30/day, global daily LLM cap), rightmost-XFF IP extraction, metadata-only logging, `GeminiLLMClient` with fallback & retries, `FakeLLMClient`, and post-LLM citation/code verifier. Integration and T1-T15 security suites pass. Quality gate: `ruff` OK, `mypy --strict` OK (26 files), `pytest` 50 passed / 89.41% coverage (`ast_analyzer.py` 96%, `graph/store.py` 95%, `retrieval/store.py` 90%, `llm/verifier.py` 94%). Security audit: `bandit` 0 issues (4221 LOC), `pytest backend/tests/security` 13 passed.

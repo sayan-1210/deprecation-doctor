@@ -32,3 +32,9 @@ Entries are appended after every roadmap phase, before every release, and after 
 - **Tools run:** `gitleaks git --pre-commit --staged`, `bandit -r backend/app ingest -c pyproject.toml`
 - **Findings:** no findings from these checks (3279 LOC scanned by bandit; 0 issues; 0 leaks in staged files).
 - **Threat model notes:** T9 strengthened: replaced dynamic `IN (?,...)` placeholders with pure parameterised SQLite `json_each(?)` queries and read-only `?mode=ro` connection. FTS5 query sanitizer strips operators and quotes every token. Zero Qdrant dependencies or secrets.
+
+## Phase 5 (2026-12-26)
+- **Tools run:** `gitleaks git --pre-commit --staged`, `bandit -r backend/app ingest -c pyproject.toml`, `pytest backend/tests/security` (13 passed)
+- **Findings:** no findings from these checks (4221 LOC scanned by bandit; 0 issues; 0 leaks in staged files).
+- **Threat model review (T1-T15):** T1-T11, T14, T15 each have automated tests in `backend/tests/security/test_threat_model.py`. T12 covered by `uv.lock`, `dependabot.yml`, `pip-audit`, SHA-pinned Actions; T13 covered by `permissions: contents: read` in CI workflows.
+- **Note on T6:** `extract_client_ip` trusts the rightmost `X-Forwarded-For` entry appended by Render's reverse proxy. Will verify live Render proxy behavior in Phase 8.
