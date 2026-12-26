@@ -5,3 +5,21 @@
 {"id":"ask-pyd-05","library":"pydantic","version":"2.10.6","question":"What should I use instead of parse_obj and from_orm?","expected_terms":["model_validate"]}
 {"id":"ask-pyd-06","library":"pydantic","version":"2.10.6","question":"What replaces allow_mutation in Field?","expected_terms":["frozen"]}
 {"id":"ask-pyd-07","library":"pydantic","version":"2.10.6","question":"How do I migrate __root__ custom root models?","expected_terms":["RootModel"]}
+{"id":"ask-pd-01","library":"pandas","version":"2.2.3","question":"What replaced DataFrame.append in pandas 2.0?","expected_terms":["concat"]}
+{"id":"ask-pd-02","library":"pandas","version":"2.2.3","question":"What replaces DataFrame.iteritems?","expected_terms":["items"]}
+{"id":"ask-pd-03","library":"pandas","version":"2.2.3","question":"What should I use instead of DataFrame.applymap?","expected_terms":["map"]}
+{"id":"ask-pd-04","library":"pandas","version":"2.2.3","question":"What replaces DataFrame.swapaxes?","expected_terms":["transpose"]}
+{"id":"ask-pd-05","library":"pandas","version":"2.2.3","question":"What replaces DataFrame.pad and DataFrame.backfill?","expected_terms":["ffill","bfill"]}
+{"id":"ask-pd-06","library":"pandas","version":"2.2.3","question":"What replaces Index.is_monotonic?","expected_terms":["is_monotonic_increasing"]}
+{"id":"ask-np-01","library":"numpy","version":"2.2.6","question":"Why were np.float, np.int, and np.bool removed?","expected_terms":["float"]}
+{"id":"ask-np-02","library":"numpy","version":"2.2.6","question":"What replaces np.NaN and np.Inf in NumPy 2.0?","expected_terms":["nan","inf"]}
+{"id":"ask-np-03","library":"numpy","version":"2.2.6","question":"What replaces np.product and np.cumproduct?","expected_terms":["prod"]}
+{"id":"ask-np-04","library":"numpy","version":"2.2.6","question":"What replaces np.alltrue and np.sometrue?","expected_terms":["all","any"]}
+{"id":"ask-np-05","library":"numpy","version":"2.2.6","question":"What replaces np.row_stack?","expected_terms":["vstack"]}
+{"id":"ask-np-06","library":"numpy","version":"2.2.6","question":"What replaces np.asfarray in NumPy 2.0?","expected_terms":["asarray"]}
+{"id":"ask-sa-01","library":"sqlalchemy","version":"2.0.59","question":"What replaces Engine.execute in SQLAlchemy 2.0?","expected_terms":["Connection"]}
+{"id":"ask-sa-02","library":"sqlalchemy","version":"2.0.59","question":"What replaces Query.get in SQLAlchemy 2.0?","expected_terms":["Session.get"]}
+{"id":"ask-sa-03","library":"sqlalchemy","version":"2.0.59","question":"What replaces Table autoload=True?","expected_terms":["autoload_with"]}
+{"id":"ask-sa-04","library":"sqlalchemy","version":"2.0.59","question":"Is MetaData(bind=engine) still supported in SQLAlchemy 2.0?","expected_terms":["no longer supported"]}
+{"id":"ask-sa-05","library":"sqlalchemy","version":"2.0.59","question":"What changed with Session.commit and subtransactions?","expected_terms":["subtransactions"]}
+{"id":"ask-sa-06","library":"sqlalchemy","version":"2.0.59","question":"What replaces declarative_base or how are 2.0 models declared?","expected_terms":["Base"]}

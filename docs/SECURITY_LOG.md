@@ -43,3 +43,8 @@ Entries are appended after every roadmap phase, before every release, and after 
 - **Tools run:** `gitleaks git --pre-commit --staged`, `bandit -r backend/app ingest -c pyproject.toml`, `npm audit --audit-level=high` (230 packages)
 - **Findings:** no findings from these checks (4225 LOC scanned by bandit; 0 issues; `npm audit` found 0 vulnerabilities after upgrading `vitest` to `4.1.12` and replacing `jsdom` with `happy-dom` to resolve initial `parse5`/`tinypool`/`@vitest/mocker` advisories).
 - **Threat model notes:** T4 (no `dangerouslySetInnerHTML`, React text rendering tested with `<script>` payload, `safeExternalUrl` enforces `https://` on citation links). Re-enabled CodeQL `javascript-typescript`.
+
+## Phase 7 & 8 (2026-12-26)
+- **Tools run:** `gitleaks git --pre-commit --staged`, `bandit -r backend/app ingest -c pyproject.toml`, `pip-audit`, `npm audit --audit-level=high`, live production attack probe (oversized 70 KB body -> 413, deeply nested code -> 400, invalid library -> 400, script tag -> text only, prompt injection -> ignored, fake `AIza...` key -> redacted, rapid repeated requests with spoofed `X-Forwarded-For` -> 429, `/docs` -> 404).
+- **Skipped (not yet applicable):** live Render `LIVE_URL` smoke test (waiting for user's Render Blueprint step in `docs/PROGRESS.md`), local Docker/Trivy (runs cleanly in GitHub Actions CI).
+- **Findings:** no findings from these checks (4247 LOC scanned by bandit; 0 issues; `npm audit` 0 vulnerabilities; live attack probe passed 8/8 checks). Qdrant reference audit confirmed zero Qdrant usage in code, env files, `render.yaml`, or workflows.

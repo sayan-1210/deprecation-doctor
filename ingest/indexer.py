@@ -42,8 +42,13 @@ def _embed_with_cache(
     chunks: list[DocChunk],
     embedder: Embedder,
     cache_dir: Path,
+    *,
+    batch_size: int = 10,
+    pause_seconds: float = 0.0,
 ) -> list[bytes]:
-    """Embed chunks with content-hash disk caching so interrupted runs resume cleanly."""
+    """Embed chunks with per-batch disk caching so interrupted runs resume cleanly."""
+    import time
+
     cache_dir.mkdir(parents=True, exist_ok=True)
     model_slug = embedder.model_name.replace("/", "_")
     packed: list[bytes | None] = [None] * len(chunks)
@@ -65,11 +70,27 @@ def _embed_with_cache(
     if missing_texts:
         cached_count = len(chunks) - len(missing_texts)
         print(f"    embedding {len(missing_texts)} new chunks (cached: {cached_count})...")
-        vectors = embedder.embed_texts(missing_texts)
-        for idx, cfile, vec in zip(missing_indices, missing_cache_files, vectors, strict=True):
-            blob = pack_vector(vec)
-            cfile.write_bytes(blob)
-            packed[idx] = blob
+        for start in range(0, len(missing_texts), batch_size):
+            b_idx = missing_indices[start : start + batch_size]
+            b_txt = missing_texts[start : start + batch_size]
+            b_files = missing_cache_files[start : start + batch_size]
+            for retry in range(4):
+                try:
+                    vectors = embedder.embed_texts(b_txt)
+                    break
+                except Exception as exc:
+                    if retry >= 3 or "429" not in str(exc):
+                        raise
+                    print("    rate-limited (429); sleeping 62s before resuming batch...")
+                    time.sleep(62.0)
+            for idx, cfile, vec in zip(b_idx, b_files, vectors, strict=True):
+                blob = pack_vector(vec)
+                cfile.write_bytes(blob)
+                packed[idx] = blob
+            done = min(start + batch_size, len(missing_texts))
+            print(f"    saved {done}/{len(missing_texts)} embeddings to cache", flush=True)
+            if pause_seconds > 0 and done < len(missing_texts):
+                time.sleep(pause_seconds)
 
     return [b for b in packed if b is not None]
 
@@ -80,6 +101,7 @@ def build_retrieval_db(
     chunks: list[DocChunk],
     embedder: Embedder,
     cache_dir: Path,
+    pause_seconds: float = 0.0,
 ) -> int:
     """Build ``data/retrieval.db`` atomically with FTS5 BM25 + L2-normalized float32 BLOBs."""
     output_path.parent.mkdir(parents=True, exist_ok=True)
@@ -87,7 +109,7 @@ def build_retrieval_db(
     if tmp_path.exists():
         tmp_path.unlink()
 
-    blobs = _embed_with_cache(chunks, embedder, cache_dir)
+    blobs = _embed_with_cache(chunks, embedder, cache_dir, pause_seconds=pause_seconds)
     conn = sqlite3.connect(str(tmp_path))
     try:
         create_retrieval_schema(conn)
@@ -177,6 +199,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         chunks=all_chunks,
         embedder=embedder,
         cache_dir=DOWNLOADS_DIR / "embeddings_cache",
+        pause_seconds=12.0,
     )
     size_kb = args.output.stat().st_size / 1024
     print(f"==> Built {args.output} ({count} chunks, {size_kb:.1f} KB)")

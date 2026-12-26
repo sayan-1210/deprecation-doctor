@@ -1,0 +1,60 @@
+name: Weekly checks
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Smoke test and dependency audits
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: true
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+      - name: Install backend deps
+        run: uv sync --frozen --group dev
+      - name: Live smoke test (if LIVE_URL configured)
+        env:
+          LIVE_URL: ${{ vars.LIVE_URL }}
+        run: |
+          if [ -n "$LIVE_URL" ]; then
+            uv run python scripts/smoke_test.py "$LIVE_URL" --timeout 95
+          else
+            echo "LIVE_URL variable not set yet; skipping live smoke test."
+          fi
+      - name: pip-audit
+        run: uv run pip-audit
+      - name: npm audit
+        run: |
+          cd frontend
+          npm ci --legacy-peer-deps
+          npm audit --audit-level=high
+      - uses: gitleaks/gitleaks-action@e0c47f4f8be36e29cdc102c57e68cb5cbf0e8d1e # v3.0.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLEAKS_ENABLE_SUMMARY: "true"
+      - name: Open issue on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --title "Weekly check failed (${{ github.run_id }})" \
+            --body "The scheduled weekly check failed. Inspect run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
