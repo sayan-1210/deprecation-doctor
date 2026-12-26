@@ -226,3 +226,354 @@ overrides:
     source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
     source_title: Pydantic V2 Migration Guide
     quote: "`regex` (use `pattern` instead)"
+
+  # --- Pandas (verified against official Pandas What's New docs) ---
+  - library: pandas
+    symbol: pandas.DataFrame.append
+    kind: method
+    deprecated_in: "1.4"
+    removed_in: "2.0"
+    replacement: pandas.concat
+    source_url: https://pandas.pydata.org/docs/whatsnew/v2.0.0.html
+    source_title: Pandas 2.0.0 What's New
+    quote: "Removed deprecated `Series.append()`, `DataFrame.append()`, use `concat()` instead (GH 35407)"
+
+  - library: pandas
+    symbol: pandas.Series.append
+    kind: method
+    deprecated_in: "1.4"
+    removed_in: "2.0"
+    replacement: pandas.concat
+    source_url: https://pandas.pydata.org/docs/whatsnew/v2.0.0.html
+    source_title: Pandas 2.0.0 What's New
+    quote: "Removed deprecated `Series.append()`, `DataFrame.append()`, use `concat()` instead (GH 35407)"
+
+  - library: pandas
+    symbol: pandas.DataFrame.iteritems
+    kind: method
+    deprecated_in: "1.5"
+    removed_in: "2.0"
+    replacement: DataFrame.items
+    source_url: https://pandas.pydata.org/docs/whatsnew/v2.0.0.html
+    source_title: Pandas 2.0.0 What's New
+    quote: "Removed deprecated `Series.iteritems()`, `DataFrame.iteritems()`, use `obj.items` instead (GH 45321)"
+
+  - library: pandas
+    symbol: pandas.Series.iteritems
+    kind: method
+    deprecated_in: "1.5"
+    removed_in: "2.0"
+    replacement: Series.items
+    source_url: https://pandas.pydata.org/docs/whatsnew/v2.0.0.html
+    source_title: Pandas 2.0.0 What's New
+    quote: "Removed deprecated `Series.iteritems()`, `DataFrame.iteritems()`, use `obj.items` instead (GH 45321)"
+
+  - library: pandas
+    symbol: pandas.DataFrame.lookup
+    kind: method
+    removed_in: "2.0"
+    source_url: https://pandas.pydata.org/docs/whatsnew/v2.0.0.html
+    source_title: Pandas 2.0.0 What's New
+    quote: "Removed deprecated `DataFrame.lookup()` (GH 35224)"
+
+  - library: pandas
+    symbol: pandas.DataFrame.slice_shift
+    kind: method
+    removed_in: "2.0"
+    source_url: https://pandas.pydata.org/docs/whatsnew/v2.0.0.html
+    source_title: Pandas 2.0.0 What's New
+    quote: "Removed `Series.slice_shift()` and `DataFrame.slice_shift()` (GH 37601)"
+
+  - library: pandas
+    symbol: pandas.DataFrame.pad
+    kind: method
+    deprecated_in: "2.0"
+    replacement: DataFrame.ffill
+    source_url: https://pandas.pydata.org/docs/whatsnew/v2.0.0.html
+    source_title: Pandas 2.0.0 What's New
+    quote: "DataFrame.pad()` in favor of `DataFrame.ffill()` (GH 33396)"
+
+  - library: pandas
+    symbol: pandas.DataFrame.backfill
+    kind: method
+    deprecated_in: "2.0"
+    replacement: DataFrame.bfill
+    source_url: https://pandas.pydata.org/docs/whatsnew/v2.0.0.html
+    source_title: Pandas 2.0.0 What's New
+    quote: "Deprecated `DataFrame.backfill()` in favor of `DataFrame.bfill()` (GH 33396)"
+
+  - library: pandas
+    symbol: pandas.Index.is_monotonic
+    kind: attribute
+    removed_in: "2.0"
+    replacement: is_monotonic_increasing
+    source_url: https://pandas.pydata.org/docs/whatsnew/v2.0.0.html
+    source_title: Pandas 2.0.0 What's New
+    quote: "`Index.is_monotonic()`, and `Series.is_monotonic()`; use `obj.is_monotonic_increasing` instead (GH 45422)"
+
+  - library: pandas
+    symbol: pandas.Index.is_all_dates
+    kind: attribute
+    removed_in: "2.0"
+    source_url: https://pandas.pydata.org/docs/whatsnew/v2.0.0.html
+    source_title: Pandas 2.0.0 What's New
+    quote: "Index.is_all_dates()` (GH 36697)"
+
+  - library: pandas
+    symbol: pandas.DataFrame.applymap
+    kind: method
+    deprecated_in: "2.1"
+    replacement: DataFrame.map
+    source_url: https://pandas.pydata.org/docs/whatsnew/v2.1.0.html
+    source_title: Pandas 2.1.0 What's New
+    quote: "DataFrame.applymap()` has been deprecated. `DataFrame.map()` has the same functionality"
+
+  - library: pandas
+    symbol: pandas.DataFrame.swapaxes
+    kind: method
+    deprecated_in: "2.1"
+    replacement: DataFrame.transpose
+    source_url: https://pandas.pydata.org/docs/whatsnew/v2.1.0.html
+    source_title: Pandas 2.1.0 What's New
+    quote: "DataFrame.swapaxes()` and `Series.swapaxes()`, use `DataFrame.transpose()` or `Series.transpose()` instead (GH 51946)"
+
+  - library: pandas
+    symbol: pandas.DataFrame.bool
+    kind: method
+    deprecated_in: "2.1"
+    source_url: https://pandas.pydata.org/docs/whatsnew/v2.1.0.html
+    source_title: Pandas 2.1.0 What's New
+    quote: "Series.bool()` and `DataFrame.bool()` (GH 51749)"
+
+  - library: pandas
+    symbol: pandas.DataFrame.first
+    kind: method
+    deprecated_in: "2.1"
+    replacement: .loc
+    source_url: https://pandas.pydata.org/docs/whatsnew/v2.1.0.html
+    source_title: Pandas 2.1.0 What's New
+    quote: "Deprecated `Series.first()` and `DataFrame.first()`; create a mask and filter using `.loc` instead (GH 45908)"
+
+  - library: pandas
+    symbol: pandas.DataFrame.last
+    kind: method
+    deprecated_in: "2.1"
+    replacement: .loc
+    source_url: https://pandas.pydata.org/docs/whatsnew/v2.1.0.html
+    source_title: Pandas 2.1.0 What's New
+    quote: "Deprecated `Series.last()` and `DataFrame.last()`; create a mask and filter using `.loc` instead (GH 53692)"
+
+  # --- NumPy (verified against official NumPy 1.24 Release Notes & 2.0 Migration Guide) ---
+  - library: numpy
+    symbol: numpy.float
+    kind: attribute
+    deprecated_in: "1.20"
+    removed_in: "1.24"
+    replacement: float
+    source_url: https://numpy.org/doc/stable/release/1.24.0-notes.html
+    source_title: NumPy 1.24.0 Release Notes
+    quote: "`np.bool`, `np.float`, `np.complex`, `np.str`, and `np.int` is expired (introduces NumPy 1.20)."
+
+  - library: numpy
+    symbol: numpy.int
+    kind: attribute
+    deprecated_in: "1.20"
+    removed_in: "1.24"
+    replacement: int
+    source_url: https://numpy.org/doc/stable/release/1.24.0-notes.html
+    source_title: NumPy 1.24.0 Release Notes
+    quote: "`np.bool`, `np.float`, `np.complex`, `np.str`, and `np.int` is expired (introduces NumPy 1.20)."
+
+  - library: numpy
+    symbol: numpy.bool
+    kind: attribute
+    deprecated_in: "1.20"
+    removed_in: "1.24"
+    replacement: bool
+    source_url: https://numpy.org/doc/stable/release/1.24.0-notes.html
+    source_title: NumPy 1.24.0 Release Notes
+    quote: "`np.bool`, `np.float`, `np.complex`, `np.str`, and `np.int` is expired (introduces NumPy 1.20)."
+
+  - library: numpy
+    symbol: numpy.str
+    kind: attribute
+    deprecated_in: "1.20"
+    removed_in: "1.24"
+    replacement: str
+    source_url: https://numpy.org/doc/stable/release/1.24.0-notes.html
+    source_title: NumPy 1.24.0 Release Notes
+    quote: "`np.bool`, `np.float`, `np.complex`, `np.str`, and `np.int` is expired (introduces NumPy 1.20)."
+
+  - library: numpy
+    symbol: numpy.complex
+    kind: attribute
+    deprecated_in: "1.20"
+    removed_in: "1.24"
+    replacement: complex
+    source_url: https://numpy.org/doc/stable/release/1.24.0-notes.html
+    source_title: NumPy 1.24.0 Release Notes
+    quote: "`np.bool`, `np.float`, `np.complex`, `np.str`, and `np.int` is expired (introduces NumPy 1.20)."
+
+  - library: numpy
+    symbol: numpy.object
+    kind: attribute
+    deprecated_in: "1.20"
+    removed_in: "1.24"
+    replacement: object
+    source_url: https://numpy.org/doc/stable/release/1.24.0-notes.html
+    source_title: NumPy 1.24.0 Release Notes
+    quote: "`np.bool`, `np.float`, `np.complex`, `np.str`, and `np.int` is expired (introduces NumPy 1.20)."
+
+  - library: numpy
+    symbol: numpy.NaN
+    kind: attribute
+    removed_in: "2.0"
+    replacement: numpy.nan
+    source_url: https://numpy.org/doc/stable/numpy_2_0_migration_guide.html
+    source_title: NumPy 2.0 Migration Guide
+    quote: "NaN | Use `np.nan` instead."
+
+  - library: numpy
+    symbol: numpy.Inf
+    kind: attribute
+    removed_in: "2.0"
+    replacement: numpy.inf
+    source_url: https://numpy.org/doc/stable/numpy_2_0_migration_guide.html
+    source_title: NumPy 2.0 Migration Guide
+    quote: "Inf | Use `np.inf` instead."
+
+  - library: numpy
+    symbol: numpy.NINF
+    kind: attribute
+    removed_in: "2.0"
+    replacement: -np.inf
+    source_url: https://numpy.org/doc/stable/numpy_2_0_migration_guide.html
+    source_title: NumPy 2.0 Migration Guide
+    quote: "NINF | Use `-np.inf` instead."
+
+  - library: numpy
+    symbol: numpy.PINF
+    kind: attribute
+    removed_in: "2.0"
+    replacement: np.inf
+    source_url: https://numpy.org/doc/stable/numpy_2_0_migration_guide.html
+    source_title: NumPy 2.0 Migration Guide
+    quote: "PINF | Use `np.inf` instead."
+
+  - library: numpy
+    symbol: numpy.product
+    kind: function
+    deprecated_in: "1.25"
+    removed_in: "2.0"
+    replacement: numpy.prod
+    source_url: https://numpy.org/doc/stable/numpy_2_0_migration_guide.html
+    source_title: NumPy 2.0 Migration Guide
+    quote: "product | Use `np.prod` instead."
+
+  - library: numpy
+    symbol: numpy.cumproduct
+    kind: function
+    removed_in: "2.0"
+    replacement: numpy.cumprod
+    source_url: https://numpy.org/doc/stable/numpy_2_0_migration_guide.html
+    source_title: NumPy 2.0 Migration Guide
+    quote: "cumproduct | Use `np.cumprod` instead."
+
+  - library: numpy
+    symbol: numpy.alltrue
+    kind: function
+    removed_in: "2.0"
+    replacement: numpy.all
+    source_url: https://numpy.org/doc/stable/numpy_2_0_migration_guide.html
+    source_title: NumPy 2.0 Migration Guide
+    quote: "alltrue | Use `np.all` instead."
+
+  - library: numpy
+    symbol: numpy.sometrue
+    kind: function
+    removed_in: "2.0"
+    replacement: numpy.any
+    source_url: https://numpy.org/doc/stable/numpy_2_0_migration_guide.html
+    source_title: NumPy 2.0 Migration Guide
+    quote: "sometrue | Use `np.any` instead."
+
+  - library: numpy
+    symbol: numpy.asfarray
+    kind: function
+    removed_in: "2.0"
+    replacement: numpy.asarray
+    source_url: https://numpy.org/doc/stable/numpy_2_0_migration_guide.html
+    source_title: NumPy 2.0 Migration Guide
+    quote: "asfarray | Use `np.asarray` with a float dtype instead."
+
+  - library: numpy
+    symbol: numpy.row_stack
+    kind: function
+    removed_in: "2.0"
+    replacement: numpy.vstack
+    source_url: https://numpy.org/doc/stable/numpy_2_0_migration_guide.html
+    source_title: NumPy 2.0 Migration Guide
+    quote: "row_stack | Use `np.vstack` instead (`row_stack` was an alias for `vstack`)."
+
+  - library: numpy
+    symbol: numpy.float_
+    kind: attribute
+    removed_in: "2.0"
+    replacement: numpy.float64
+    source_url: https://numpy.org/doc/stable/numpy_2_0_migration_guide.html
+    source_title: NumPy 2.0 Migration Guide
+    quote: "float_ | Use `np.float64` instead."
+
+  - library: numpy
+    symbol: numpy.complex_
+    kind: attribute
+    removed_in: "2.0"
+    replacement: numpy.complex128
+    source_url: https://numpy.org/doc/stable/numpy_2_0_migration_guide.html
+    source_title: NumPy 2.0 Migration Guide
+    quote: "complex_ | Use `np.complex128` instead."
+
+  # --- SQLAlchemy (verified against official SQLAlchemy 2.0 Migration Guide) ---
+  - library: sqlalchemy
+    symbol: sqlalchemy.Engine.execute
+    kind: method
+    removed_in: "2.0"
+    replacement: Connection.execute
+    source_url: https://docs.sqlalchemy.org/en/20/changelog/migration_20.html
+    source_title: SQLAlchemy 2.0 Migration Guide
+    quote: "the use of the `Engine.execute()` method that’s part of the “connectionless execution” API."
+
+  - library: sqlalchemy
+    symbol: sqlalchemy.orm.Query.get
+    kind: method
+    legacy_in: "2.0"
+    replacement: Session.get
+    source_url: https://docs.sqlalchemy.org/en/20/changelog/migration_20.html
+    source_title: SQLAlchemy 2.0 Migration Guide
+    quote: "The `Query.get()` method remains for legacy purposes, but the primary interface is now the `Session.get()` method:"
+
+  - library: sqlalchemy
+    symbol: sqlalchemy.Table.autoload
+    kind: parameter
+    removed_in: "2.0"
+    replacement: autoload_with
+    source_url: https://docs.sqlalchemy.org/en/20/changelog/migration_20.html
+    source_title: SQLAlchemy 2.0 Migration Guide
+    quote: 'Table("t", metadata_obj, autoload=True)  # use autoload_with=engine'
+
+  - library: sqlalchemy
+    symbol: sqlalchemy.MetaData.bind
+    kind: parameter
+    removed_in: "2.0"
+    source_url: https://docs.sqlalchemy.org/en/20/changelog/migration_20.html
+    source_title: SQLAlchemy 2.0 Migration Guide
+    quote: "metadata_obj = MetaData(bind=engine)  # no longer supported"
+
+  - library: sqlalchemy
+    symbol: sqlalchemy.orm.Session.query
+    kind: method
+    legacy_in: "2.0"
+    replacement: select()
+    source_url: https://docs.sqlalchemy.org/en/20/changelog/migration_20.html
+    source_title: SQLAlchemy 2.0 Migration Guide
+    quote: "The `Query.get()` method remains for legacy purposes, but the primary interface is now the `Session.get()` method:"

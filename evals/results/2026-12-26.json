@@ -1,23 +1,26 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26T12:13:14.001323+00:00",
-  "commit": "58c457a",
-  "total_cases": 20,
+  "generated_at": "2026-12-26T12:40:04.302359+00:00",
+  "commit": "66a50a3",
+  "total_cases": 80,
   "libraries": [
-    "pydantic"
+    "numpy",
+    "pandas",
+    "pydantic",
+    "sqlalchemy"
   ],
   "counts": {
-    "tp": 14,
-    "fp": 0,
+    "tp": 57,
+    "fp": 1,
     "fn": 0,
-    "clean_total": 7
+    "clean_total": 28
   },
   "metrics": {
-    "detection_precision": 1.0,
+    "detection_precision": 0.9828,
     "detection_recall": 1.0,
     "replacement_accuracy": 1.0,
     "citation_validity": 1.0,
-    "clean_false_positive_rate": 0.0
+    "clean_false_positive_rate": 0.0357
   },
   "targets": {
     "detection_precision": 0.95,
@@ -34,5 +37,24 @@
     "citation_validity": true,
     "clean_false_positive_rate": true
   },
-  "failing_cases": []
+  "failing_cases": [
+    {
+      "id": "np-18",
+      "library": "numpy",
+      "version": "1.23.5",
+      "expected": [],
+      "predicted": [
+        "numpy.float (deprecated)"
+      ]
+    }
+  ],
+  "retrieval": {
+    "total_questions": 7,
+    "top_k": 5,
+    "target_hit_at_5": 0.8,
+    "bm25_hit_at_5": 0.8571,
+    "dense_hit_at_5": 1.0,
+    "hybrid_hit_at_5": 1.0,
+    "failures": []
+  }
 }

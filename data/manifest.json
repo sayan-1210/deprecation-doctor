@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:10:31.540518+00:00",
+  "generated_at": "2026-12-26T12:39:56.256083+00:00",
   "models": {
     "llm_model": "gemini-3.1-flash-lite",
     "llm_fallback_model": "gemini-3.8-flash",
@@ -36,12 +36,105 @@
         "1.10.27": "d714c3df0db634a6720abdc204d7b3bfc6c62d4ef7b4f9dcd64b37c29187a058",
         "2.14.4": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc"
       }
+    },
+    "pandas": {
+      "versions": [
+        "1.4.4",
+        "1.5.3",
+        "2.0.3",
+        "2.1.4",
+        "2.2.3",
+        "2.3.3",
+        "3.0.6",
+        "3.1.2"
+      ],
+      "latest": "3.1.2",
+      "sources": [
+        {
+          "url": "https://pandas.pydata.org/docs/whatsnew/v2.0.0.html",
+          "title": "Pandas 2.0.0 What's New",
+          "sha256": "cfdf2d3907096df5dce3ff60bcfd2fb0ff765ecd38c0c36c518138a4a045d28d"
+        },
+        {
+          "url": "https://pandas.pydata.org/docs/whatsnew/v2.1.0.html",
+          "title": "Pandas 2.1.0 What's New",
+          "sha256": "822320d14f4d30f5eb16aa31751f6392d0f8acc8fcd9158c2f3ec5e575331fc9"
+        },
+        {
+          "url": "https://pandas.pydata.org/docs/whatsnew/v2.2.0.html",
+          "title": "Pandas 2.2.0 What's New",
+          "sha256": "33c4e1cac035e5e09f7346ba6bdb585b29066be296187e4b7e60c12a27d5597b"
+        }
+      ],
+      "wheel_sha256": {
+        "3.1.2": "32a1b598e148b8c1ea028f3dc1324dd0d8f4d2850e968151638edf6efd31c276"
+      }
+    },
+    "numpy": {
+      "versions": [
+        "1.23.5",
+        "1.25.2",
+        "1.26.4",
+        "2.0.2",
+        "2.1.3",
+        "2.2.6",
+        "2.3.5",
+        "2.4.6",
+        "2.5.5"
+      ],
+      "latest": "2.5.5",
+      "sources": [
+        {
+          "url": "https://numpy.org/doc/stable/numpy_2_0_migration_guide.html",
+          "title": "NumPy 2.0 Migration Guide",
+          "sha256": "5762959729275aa565d06efe51933ae8164b3d1fe74efd17dc1e63e460f93a79"
+        },
+        {
+          "url": "https://numpy.org/doc/stable/release/1.24.0-notes.html",
+          "title": "NumPy 1.24.0 Release Notes",
+          "sha256": "8b4b530086b7fa13f1d2ad26af90648eeee9925ed7406f1ac8defc7a80c4546a"
+        }
+      ],
+      "wheel_sha256": {
+        "2.5.5": "919eb420662b0b4ba34889df503f3d5329775b0c1d5f7e5f5af4fba8315b1e30"
+      }
+    },
+    "sqlalchemy": {
+      "versions": [
+        "1.4.54",
+        "2.0.59",
+        "2.1.10"
+      ],
+      "latest": "2.1.10",
+      "sources": [
+        {
+          "url": "https://docs.sqlalchemy.org/en/20/changelog/migration_20.html",
+          "title": "SQLAlchemy 2.0 Migration Guide",
+          "sha256": "ec5db09620f79fbfa7713c3344c58c4afea337d2e0fbce99f0407ac2aa968636"
+        }
+      ],
+      "wheel_sha256": {
+        "1.4.54": "f941aaf15f47f316123e1933f9ea91a6efda73a161a6ab6046d1cde37be62c88",
+        "2.1.10": "36e0fa81c6913ea27d3d7785a9ee93e3d136563cb70b24b87286de3cd37cf12c"
+      }
     }
   },
   "graph_counts": {
     "pydantic": {
       "symbols": 74,
       "edges": 102
+    },
+    "pandas": {
+      "symbols": 60,
+      "edges": 75
+    },
+    "numpy": {
+      "symbols": 45,
+      "edges": 72
+    },
+    "sqlalchemy": {
+      "symbols": 82,
+      "edges": 88
     }
   }
 }

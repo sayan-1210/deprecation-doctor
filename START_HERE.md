@@ -11,7 +11,6 @@ Do these once. After that, paste PROMPT.md into Antigravity.
 |---|---|---|
 | GitHub | github.com | run `gh auth login` in a terminal |
 | Gemini API key | aistudio.google.com | the key (project with NO billing, so it cannot charge you) |
-| Qdrant Cloud free cluster | cloud.qdrant.io | cluster URL and API key |
 | Render (Hobby, free) | render.com, sign in with GitHub | nothing yet |
 
 ## 3. Prepare the folder
@@ -26,7 +25,7 @@ In Project Settings:
 - Sandbox mode: **On**
 - Outside-folder file access: **Always Ask** (keep)
 - Artifact review policy: **Always Proceed**
-- Network access rules, allow: github.com, pypi.org, files.pythonhosted.org, registry.npmjs.org, generativelanguage.googleapis.com, your Qdrant host, onrender.com, and the documentation sites in docs/DATA_PIPELINE.md
+- Network access rules, allow: github.com, pypi.org, files.pythonhosted.org, registry.npmjs.org, generativelanguage.googleapis.com, onrender.com, and the documentation sites in docs/DATA_PIPELINE.md
 - Terminal deny list: `rm -rf`, `sudo`, `git push --force`
 
 Do not use Turbo mode. It lets the agent run anything, anywhere on your computer.
@@ -39,7 +38,7 @@ Paste everything inside PROMPT.md into a new conversation.
 ## 6. The one step in the middle: Render
 When the agent writes "RENDER STEP" in docs/PROGRESS.md:
 1. Render dashboard > New > Blueprint > pick your repo.
-2. Enter GEMINI_API_KEY, QDRANT_URL, QDRANT_API_KEY when asked.
+2. Enter GEMINI_API_KEY when asked.
 3. Put the live URL in `.env` as `LIVE_URL=`.
 4. Send: `Render is set up. Continue.`
 
