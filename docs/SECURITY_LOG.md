@@ -15,3 +15,10 @@ Entries are appended after every roadmap phase, before every release, and after 
 - **Findings:** no findings from these checks (1018 LOC scanned by bandit; 0 issues).
 - **Threat model notes:** T1 (`ast.parse` only, no exec/eval/import/subprocess) and T2 (length, AST node count, nesting depth, null-byte, `RecursionError`/`MemoryError`/`ValueError` guards) implemented and unit-tested.
 - **Severity / fix / test:** None required. Also fixed CI `gitleaks-action` (`GITHUB_TOKEN`), `frontend/.gitkeep` for Docker build, and deferred CodeQL `javascript-typescript` until Phase 6.
+
+## Phase 2 (2026-12-26)
+- **Tools run:** `gitleaks git --pre-commit --staged`, `bandit -r backend/app ingest -c pyproject.toml`
+- **Skipped (not yet applicable):** `npm audit` (Phase 6), `trivy` (runs in CI), `pip-audit` (no new dependencies), `pytest backend/tests/security` (Phase 5)
+- **Findings:** no findings from these checks (2680 LOC scanned by bandit; 0 issues; 0 leaks in staged files).
+- **Threat model notes:** T9 (parameterised queries, `?mode=ro` read-only SQLite), T10 (strict HTTPS allowlist with per-hop redirect validation), T11 (wheels only, PyPI SHA-256 verification, zip-slip/symlink/size guards, no install/import), T14 (verbatim evidence substring check; 50/50 Pydantic override quotes verified against fetched official migration guide).
+- **Severity / fix / test:** None required.

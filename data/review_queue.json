@@ -1,0 +1,6106 @@
+{
+  "items": [
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.create_model_from_namedtuple",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.create_model_from_typeddict",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.title",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.anystr_lower",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.anystr_upper",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.anystr_strip_whitespace",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.min_anystr_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.max_anystr_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.validate_all",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.extra",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.allow_mutation",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.frozen",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.allow_population_by_field_name",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.use_enum_values",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.fields",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.validate_assignment",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.error_msg_templates",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.arbitrary_types_allowed",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.orm_mode",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.getter_dict",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.alias_generator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.keep_untouched",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.schema_extra",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.json_loads",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.json_dumps",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.json_encoders",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.underscore_attrs_are_private",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.allow_inf_nan",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.copy_on_model_validation",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.smart_union",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.post_init_call",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.get_field_info",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig.prepare_field",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.ConfigDict.anystr_lower",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.ConfigDict.anystr_strip_whitespace",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.ConfigDict.min_anystr_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.ConfigDict.max_anystr_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.ConfigDict.validate_all",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.ConfigDict.allow_mutation",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.ConfigDict.allow_population_by_field_name",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.ConfigDict.fields",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.ConfigDict.error_msg_templates",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.ConfigDict.orm_mode",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.ConfigDict.getter_dict",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.ConfigDict.keep_untouched",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.ConfigDict.schema_extra",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.ConfigDict.json_loads",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.ConfigDict.json_dumps",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.ConfigDict.underscore_attrs_are_private",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.ConfigDict.copy_on_model_validation",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.ConfigDict.post_init_call",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validate_arguments",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.BaseSettings",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.Required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.Protocol",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.compiled",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.annotated_types",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.class_validators.Validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.class_validators.ValidatorCallable",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.class_validators.ValidatorsList",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.class_validators.ValidatorListDict",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.class_validators.VALIDATOR_CONFIG_KEY",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.class_validators.ROOT_VALIDATOR_CONFIG_KEY",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.class_validators.validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.class_validators.root_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.class_validators.ValidatorGroup",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.class_validators.extract_validators",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.class_validators.extract_root_validators",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.class_validators.inherit_validators",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.class_validators.make_generic_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.class_validators.prep_validators",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.class_validators.all_kwargs",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.class_validators.gather_all_validators",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.color.r_rgba",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.color.r_hsla",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.Extra",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.BaseConfig",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.get_config",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.inherit_config",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.config.prepare_config",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.dataclasses.set_validation",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.dataclasses.create_pydantic_model_from_dataclass",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.dataclasses.is_builtin_dataclass",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.dataclasses.make_dataclass_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.datetime_parse.date_expr",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.datetime_parse.time_expr",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.datetime_parse.date_re",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.datetime_parse.time_re",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.datetime_parse.datetime_re",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.datetime_parse.standard_duration_re",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.datetime_parse.iso8601_duration_re",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.datetime_parse.EPOCH",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.datetime_parse.MS_WATERSHED",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.datetime_parse.MAX_NUMBER",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.datetime_parse.StrBytesIntFloat",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.datetime_parse.get_numeric",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.datetime_parse.from_unix_seconds",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.datetime_parse.parse_date",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.datetime_parse.parse_time",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.datetime_parse.parse_datetime",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.datetime_parse.parse_duration",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.decorator.validate_arguments",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.env_settings.env_file_sentinel",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.env_settings.SettingsSourceCallable",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.env_settings.DotenvType",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.env_settings.SettingsError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.env_settings.BaseSettings",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.env_settings.InitSettingsSource",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.env_settings.EnvSettingsSource",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.env_settings.SecretsSettingsSource",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.env_settings.read_env_file",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.env_settings.find_case_path",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.PydanticTypeError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.PydanticValueError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.ConfigError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.MissingError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.ExtraError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.NoneIsNotAllowedError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.NoneIsAllowedError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.WrongConstantError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.NotNoneError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.BoolError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.BytesError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.DictError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.EmailError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.UrlError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.UrlSchemeError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.UrlSchemePermittedError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.UrlUserInfoError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.UrlHostError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.UrlHostTldError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.UrlPortError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.UrlExtraError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.EnumMemberError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.IntegerError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.FloatError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.PathError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.PathNotExistsError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.PathNotAFileError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.PathNotADirectoryError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.PyObjectError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.SequenceError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.ListError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.SetError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.FrozenSetError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.TupleError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.TupleLengthError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.ListMinLengthError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.ListMaxLengthError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.ListUniqueItemsError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.SetMinLengthError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.SetMaxLengthError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.FrozenSetMinLengthError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.FrozenSetMaxLengthError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.AnyStrMinLengthError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.AnyStrMaxLengthError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.StrError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.StrRegexError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.NumberNotGtError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.NumberNotGeError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.NumberNotLtError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.NumberNotLeError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.NumberNotMultipleError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.DecimalError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.DecimalIsNotFiniteError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.DecimalMaxDigitsError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.DecimalMaxPlacesError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.DecimalWholeDigitsError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.DateTimeError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.DateError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.DateNotInThePastError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.DateNotInTheFutureError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.TimeError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.DurationError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.HashableError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.UUIDError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.UUIDVersionError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.ArbitraryTypeError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.ClassError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.SubclassError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.JsonError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.JsonTypeError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.PatternError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.DataclassTypeError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.CallableError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.EnumError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.IntEnumError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.IPvAnyAddressError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.IPvAnyInterfaceError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.IPvAnyNetworkError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.IPv4AddressError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.IPv6AddressError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.IPv4NetworkError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.IPv6NetworkError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.IPv4InterfaceError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.IPv6InterfaceError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.ColorError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.StrictBoolError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.NotDigitError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.LuhnValidationError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.InvalidLengthForBrand",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.InvalidByteSize",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.InvalidByteSizeUnit",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.MissingDiscriminator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.errors.InvalidDiscriminator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.error_wrappers.ErrorWrapper",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.error_wrappers.ValidationError",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.Required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.T",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.UndefinedType",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.Undefined",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.ValidateReturn",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.LocStr",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.BoolUndefined",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.include",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.const",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.gt",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.ge",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.lt",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.le",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.multiple_of",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.allow_inf_nan",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.max_digits",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.decimal_places",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.min_items",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.max_items",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.unique_items",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.min_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.max_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.allow_mutation",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.regex",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.extra",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.get_constraints",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.FieldInfo.update_from_config",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.SHAPE_SINGLETON",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.SHAPE_LIST",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.SHAPE_SET",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.SHAPE_MAPPING",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.SHAPE_TUPLE",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.SHAPE_TUPLE_ELLIPSIS",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.SHAPE_SEQUENCE",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.SHAPE_FROZENSET",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.SHAPE_ITERABLE",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.SHAPE_GENERIC",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.SHAPE_DEQUE",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.SHAPE_DICT",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.SHAPE_DEFAULTDICT",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.SHAPE_COUNTER",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.SHAPE_NAME_LOOKUP",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.MAPPING_LIKE_SHAPES",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.ModelField",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.DeferredType",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.fields.is_finalvar_with_default_val",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.generics.GenericModelT",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.generics.TypeVarType",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.generics.CacheKey",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.generics.Parametrization",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.generics.GenericTypesCache",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.generics.AssignedParameters",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.generics.GenericModel",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.generics.replace_types",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.generics.check_parameters_count",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.generics.DictValues",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.generics.iter_contained_typevars",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.generics.get_caller_frame_info",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.json.pydantic_encoder",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.json.custom_pydantic_encoder",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.json.timedelta_isoformat",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.main.BaseModel.Config",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.main.validate_model",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.mypy.PydanticPlugin.get_function_hook",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.mypy.PydanticPlugin.get_class_decorator_hook",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.mypy.PydanticPluginConfig.warn_untyped_fields",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.mypy.from_orm_callback",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.mypy.PydanticModelTransformer.adjust_validator_signatures",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.mypy.PydanticModelTransformer.collect_fields",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.mypy.PydanticModelTransformer.add_construct_method",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.mypy.PydanticModelTransformer.get_is_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.mypy.PydanticModelTransformer.type_has_implicit_default",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.mypy.PydanticModelField.is_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.mypy.ModelConfigData.allow_mutation",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.mypy.ModelConfigData.orm_mode",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.mypy.ModelConfigData.allow_population_by_field_name",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.mypy.ModelConfigData.set_values_dict",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.mypy.error_from_orm",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.mypy.error_default_and_default_factory_specified",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.mypy.get_fullname",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.mypy.get_name",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyUrl.strip_whitespace",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyUrl.min_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyUrl.max_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyUrl.allowed_schemes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyUrl.tld_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyUrl.user_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyUrl.host_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyUrl.hidden_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyUrl.user",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyUrl.tld",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyUrl.host_type",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyUrl.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyUrl.validate_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyUrl.validate_host",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyUrl.get_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyUrl.apply_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyHttpUrl.strip_whitespace",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyHttpUrl.min_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyHttpUrl.max_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyHttpUrl.tld_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyHttpUrl.user_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyHttpUrl.host_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyHttpUrl.hidden_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyHttpUrl.user",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyHttpUrl.tld",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyHttpUrl.host_type",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyHttpUrl.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyHttpUrl.validate_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyHttpUrl.validate_host",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyHttpUrl.get_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyHttpUrl.apply_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AnyHttpUrl.allowed_schemes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.HttpUrl.strip_whitespace",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.HttpUrl.min_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.HttpUrl.allowed_schemes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.HttpUrl.user_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.HttpUrl.host_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.HttpUrl.user",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.HttpUrl.tld",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.HttpUrl.host_type",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.HttpUrl.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.HttpUrl.validate_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.HttpUrl.validate_host",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.HttpUrl.apply_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.HttpUrl.tld_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.HttpUrl.max_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.HttpUrl.hidden_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.HttpUrl.get_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.FileUrl.strip_whitespace",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.FileUrl.min_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.FileUrl.max_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.FileUrl.tld_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.FileUrl.user_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.FileUrl.hidden_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.FileUrl.user",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.FileUrl.tld",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.FileUrl.host_type",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.FileUrl.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.FileUrl.validate_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.FileUrl.validate_host",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.FileUrl.get_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.FileUrl.apply_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.FileUrl.allowed_schemes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.FileUrl.host_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.PostgresDsn.strip_whitespace",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.PostgresDsn.min_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.PostgresDsn.max_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.PostgresDsn.tld_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.PostgresDsn.host_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.PostgresDsn.hidden_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.PostgresDsn.user",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.PostgresDsn.password",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.PostgresDsn.tld",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.PostgresDsn.host_type",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.PostgresDsn.port",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.PostgresDsn.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.PostgresDsn.validate_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.PostgresDsn.validate_host",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.PostgresDsn.get_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.PostgresDsn.apply_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.PostgresDsn.allowed_schemes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.PostgresDsn.user_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.CockroachDsn.strip_whitespace",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.CockroachDsn.min_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.CockroachDsn.max_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.CockroachDsn.tld_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.CockroachDsn.host_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.CockroachDsn.hidden_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.CockroachDsn.user",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.CockroachDsn.tld",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.CockroachDsn.host_type",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.CockroachDsn.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.CockroachDsn.validate_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.CockroachDsn.validate_host",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.CockroachDsn.get_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.CockroachDsn.apply_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.CockroachDsn.allowed_schemes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.CockroachDsn.user_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AmqpDsn.strip_whitespace",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AmqpDsn.min_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AmqpDsn.max_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AmqpDsn.tld_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AmqpDsn.user_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AmqpDsn.hidden_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AmqpDsn.user",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AmqpDsn.tld",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AmqpDsn.host_type",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AmqpDsn.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AmqpDsn.validate_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AmqpDsn.validate_host",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AmqpDsn.get_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AmqpDsn.apply_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AmqpDsn.allowed_schemes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.AmqpDsn.host_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.RedisDsn.strip_whitespace",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.RedisDsn.min_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.RedisDsn.max_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.RedisDsn.tld_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.RedisDsn.user_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.RedisDsn.hidden_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.RedisDsn.user",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.RedisDsn.tld",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.RedisDsn.host_type",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.RedisDsn.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.RedisDsn.validate_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.RedisDsn.validate_host",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.RedisDsn.apply_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.RedisDsn.allowed_schemes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.RedisDsn.host_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.RedisDsn.get_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.strip_whitespace",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.min_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.max_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.tld_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.user_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.host_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.hidden_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.user",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.password",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.host",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.tld",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.host_type",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.port",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.validate_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.validate_host",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.apply_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.allowed_schemes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.MongoDsn.get_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.KafkaDsn.strip_whitespace",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.KafkaDsn.min_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.KafkaDsn.max_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.KafkaDsn.tld_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.KafkaDsn.user_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.KafkaDsn.host_required",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.KafkaDsn.hidden_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.KafkaDsn.user",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.KafkaDsn.tld",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.KafkaDsn.host_type",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.KafkaDsn.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.KafkaDsn.validate_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.KafkaDsn.validate_host",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.KafkaDsn.apply_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.KafkaDsn.allowed_schemes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.KafkaDsn.get_default_parts",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.stricturl",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.EmailStr.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.NameEmail.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.IPvAnyAddress.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.IPvAnyInterface.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.networks.IPvAnyNetwork.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.parse.Protocol",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.parse.load_str_bytes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.parse.load_file",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.default_prefix",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.default_ref_template",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.TypeModelOrEnum",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.TypeModelSet",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.schema",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.model_schema",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.get_field_info_schema",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.field_schema",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.numeric_types",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.get_field_schema_validations",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.get_model_name_map",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.get_flat_models_from_model",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.get_flat_models_from_field",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.get_flat_models_from_fields",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.get_flat_models_from_models",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.get_long_model_name",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.field_type_schema",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.model_process_schema",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.model_type_schema",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.enum_process_schema",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.field_singleton_sub_fields_schema",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.field_class_to_schema",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.json_scheme",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.add_field_type_to_schema",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.get_schema_ref",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.field_singleton_schema",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.multitypes_literal_field_for_schema",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.encode_default",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.get_annotation_from_field_info",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.get_annotation_with_constraints",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.normalize_name",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.schema.SkipField",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.tools.parse_obj_as",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.tools.parse_file_as",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.tools.parse_raw_as",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.tools.schema_of",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.tools.schema_json_of",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.NoneStr",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.NoneBytes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.StrBytes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.NoneStrBytes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.ConstrainedInt",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.ConstrainedFloat",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.ConstrainedBytes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.ConstrainedStr",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.ConstrainedSet",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.ConstrainedFrozenSet",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.ConstrainedList",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.PyObject",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.ConstrainedDecimal",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.JsonWrapper",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.SecretField",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.SecretStr.min_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.SecretStr.max_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.SecretStr.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.SecretStr.display",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.SecretBytes.min_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.SecretBytes.max_length",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.SecretBytes.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.SecretBytes.display",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.PaymentCardNumber.validate_length_for_brand",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.ByteSize.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.PastDate.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.FutureDate.validate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.types.ConstrainedDate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.typing_base",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.get_all_type_hints",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.AnyCallable",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.NoArgAnyCallable",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.get_origin",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.get_args",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.is_union",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.WithArgsTypes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.StrPath",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.TupleGenerator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.DictStrAny",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.DictAny",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.SetStr",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.ListStr",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.IntStr",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.AbstractSetIntStr",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.DictIntStrAny",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.MappingIntStrAny",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.CallableGenerator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.ReprArgs",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.AnyClassMethod",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.NoneType",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.is_none_type",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.display_as_type",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.resolve_annotations",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.is_callable_type",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.is_literal_type",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.all_literal_values",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.is_namedtuple",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.is_typeddict",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.is_typeddict_special",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.is_new_type",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.new_type_supertype",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.is_classvar",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.is_finalvar",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.update_field_forward_refs",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.update_model_forward_refs",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.typing.get_sub_types",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.version_info",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.ROOT_KEY",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.import_string",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.sequence_like",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.validate_field_name",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.lenient_isinstance",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.lenient_issubclass",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.in_ipython",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.is_valid_identifier",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.deep_update",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.update_not_none",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.almost_equal_floats",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.get_model",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.to_camel",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.to_lower_camel",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.PyObjectStr",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.Representation",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.GetterDict",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.ValueItems",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.ClassAttribute",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.path_type",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.smart_deepcopy",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.is_valid_field",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.DUNDER_ATTRIBUTES",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.get_unique_discriminator_alias",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.utils.get_discriminator_alias_and_values",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.ConstrainedNumber",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.AnyOrderedDict",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.Number",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.StrBytes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.str_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.strict_str_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.bytes_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.strict_bytes_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.BOOL_FALSE",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.BOOL_TRUE",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.bool_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.max_str_int",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.int_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.strict_int_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.float_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.strict_float_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.float_finite_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.number_multiple_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.number_size_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.constant_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.anystr_length_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.anystr_strip_whitespace",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.anystr_upper",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.anystr_lower",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.ordered_dict_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.dict_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.list_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.tuple_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.set_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.frozenset_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.deque_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.enum_member_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.uuid_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.decimal_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.hashable_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.ip_v4_address_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.ip_v6_address_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.ip_v4_network_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.ip_v6_network_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.ip_v4_interface_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.ip_v6_interface_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.path_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.path_exists_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.callable_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.enum_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.int_enum_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.make_literal_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.constr_length_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.constr_strip_whitespace",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.constr_upper",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.constr_lower",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.validate_json",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.T",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.make_arbitrary_type_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.make_class_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.any_class_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.none_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.pattern_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.NamedTupleT",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.make_namedtuple_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.make_typeddict_validator",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.IfConfig",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validators.find_validators",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.version.compiled",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.validate_model",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.stricturl",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.EmailStr",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.IPvAnyAddress",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.IPvAnyInterface",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.IPvAnyNetwork",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.parse_file_as",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.parse_raw_as",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.NoneStr",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.NoneBytes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.StrBytes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.NoneStrBytes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.ConstrainedInt",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.ConstrainedFloat",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.ConstrainedBytes",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.ConstrainedStr",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.ConstrainedSet",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.ConstrainedFrozenSet",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.ConstrainedList",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.ConstrainedDecimal",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.JsonWrapper",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.SecretField",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    },
+    {
+      "library": "pydantic",
+      "symbol": "pydantic.ConstrainedDate",
+      "edge_type": "removed_in",
+      "version": "2.14.4",
+      "extractor": "griffe_diff",
+      "confidence": "0.75",
+      "reason": "Low confidence automatic extraction"
+    }
+  ]
+}
