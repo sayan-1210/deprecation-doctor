@@ -1,6 +1,6 @@
 # Multi-stage Dockerfile for Deprecation Doctor
 # Stage 1: Build React frontend (when present)
-FROM node:22-slim AS frontend-builder
+FROM node:26-slim AS frontend-builder
 WORKDIR /build/frontend
 COPY frontend/ ./
 RUN if [ -f package-lock.json ]; then npm ci && npm run build; else mkdir -p dist; fi
