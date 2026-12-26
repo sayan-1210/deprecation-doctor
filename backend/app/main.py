@@ -9,7 +9,7 @@ from typing import Any
 
 from fastapi import FastAPI, Request, Response
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import JSONResponse
+from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 
 from app.api.routes import router as api_router
@@ -189,6 +189,12 @@ def create_app(
 
     dist_dir = cfg.frontend_dist_dir
     if dist_dir.exists() and (dist_dir / "index.html").exists():
+        index_file = dist_dir / "index.html"
+
+        @app.get("/evals")
+        async def evals_spa() -> FileResponse:
+            return FileResponse(str(index_file))
+
         app.mount("/", StaticFiles(directory=str(dist_dir), html=True), name="static")
 
     return app

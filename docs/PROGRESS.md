@@ -1,7 +1,7 @@
 # Progress
 
 ## Current phase
-5 (complete — next: Phase 6 React frontend and accessibility checks)
+6 (complete — next: Phase 7 pandas, numpy, sqlalchemy & full evals)
 
 ## Tasks
 - [x] Phase 0
@@ -10,7 +10,7 @@
 - [x] Phase 3
 - [x] Phase 4
 - [x] Phase 5
-- [ ] Phase 6
+- [x] Phase 6
 - [ ] Phase 7
 - [ ] Phase 8
 - [ ] Phase 9
@@ -37,3 +37,4 @@
 - 2026-12-26: Phase 3 complete. Added 20 verified Pydantic golden cases (15 dev, 5 held_out) in `evals/golden.jsonl` and `evals/runner.py`. Real Pydantic eval scores: precision 1.0000, recall 1.0000, replacement 1.0000, citation validity 1.0000, clean FP rate 0.0000 (saved to `evals/results/latest.json`). Added key-free eval gate to CI. Quality gate: `ruff` OK, `mypy --strict` OK, `pytest` 31 passed / 94.44% coverage. Security audit: `bandit` 0 issues.
 - 2026-12-26: Phase 4 complete. Replaced Qdrant with read-only SQLite FTS5 BM25 + L2-normalized `float32` Gemini embeddings (`gemini-embedding-2`, 768 dims) + NumPy cosine similarity + RRF fusion in `data/retrieval.db` (33 Pydantic chunks, 268.0 KB). Fixed `gemini-embedding-2` batch API quirk (wrap each string in `types.Content`). Real Pydantic retrieval eval (7 questions): BM25 hit@5 0.8571, dense hit@5 1.0000, hybrid hit@5 1.0000. Quality gate: `ruff` OK, `mypy --strict` OK (18 files), `pytest` 33 passed / 90.81% coverage (`retrieval/store.py` 90%). Security audit: `bandit` 0 issues (3279 LOC).
 - 2026-12-26: Phase 5 complete. Built FastAPI endpoints (`/api/check`, `/api/ask`, `/api/libraries`, `/api/evals`, `/health`), secret redaction, LRU cache, rate limiter (5/min, 30/day, global daily LLM cap), rightmost-XFF IP extraction, metadata-only logging, `GeminiLLMClient` with fallback & retries, `FakeLLMClient`, and post-LLM citation/code verifier. Integration and T1-T15 security suites pass. Quality gate: `ruff` OK, `mypy --strict` OK (26 files), `pytest` 50 passed / 89.41% coverage (`ast_analyzer.py` 96%, `graph/store.py` 95%, `retrieval/store.py` 90%, `llm/verifier.py` 94%). Security audit: `bandit` 0 issues (4221 LOC), `pytest backend/tests/security` 13 passed.
+- 2026-12-26: Phase 6 complete. Built React + TypeScript + Vite frontend strictly following `docs/UI_SPEC.md` (plain CSS, light/dark, 760px max width, Check code + Ask the docs + `/evals`, LCS line diff with Copy button, `aria-live`, `Ctrl/Cmd+Enter`, 360px responsive, zero `dangerouslySetInnerHTML`). Upgraded `vitest` to `4.1.12` and switched `jsdom` to `happy-dom` (`npm audit`: 0 vulnerabilities). Quality gate: `ruff`/`mypy`/`eslint`/`tsc` OK, `pytest` 50 passed / 89.44% coverage, `vitest` 5 passed, `vite build` 239 kB JS + 5.9 kB CSS. Security audit: `bandit` 0 issues (4225 LOC), `npm audit` 0 findings. Re-enabled CodeQL `javascript-typescript`. (Visual browser screenshots scheduled after Phase 7 loads all 4 libraries.)
