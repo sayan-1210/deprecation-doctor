@@ -48,3 +48,8 @@ Entries are appended after every roadmap phase, before every release, and after 
 - **Tools run:** `gitleaks git --pre-commit --staged`, `bandit -r backend/app ingest -c pyproject.toml`, `pip-audit`, `npm audit --audit-level=high`, live production attack probe (oversized 70 KB body -> 413, deeply nested code -> 400, invalid library -> 400, script tag -> text only, prompt injection -> ignored, fake `AIza...` key -> redacted, rapid repeated requests with spoofed `X-Forwarded-For` -> 429, `/docs` -> 404).
 - **Skipped (not yet applicable):** live Render `LIVE_URL` smoke test (waiting for user's Render Blueprint step in `docs/PROGRESS.md`), local Docker/Trivy (runs cleanly in GitHub Actions CI).
 - **Findings:** no findings from these checks (4247 LOC scanned by bandit; 0 issues; `npm audit` 0 vulnerabilities; live attack probe passed 8/8 checks). Qdrant reference audit confirmed zero Qdrant usage in code, env files, `render.yaml`, or workflows.
+
+## Phase 9 Release Audit (2026-12-26)
+- **Live deployment checks (`https://deprecation-doctor.onrender.com`):** `/health` 200 OK (commit `9cb5c16`), CSP/HSTS/`X-Content-Type-Options`/`Referrer-Policy` headers verified present, `/docs` returns 404, `/api/check` returns verified graph + LLM output (`degraded=False`), `/api/ask` returns grounded citation (`found=True`), syntax error returns generic structured 422 with line number only.
+- **Scans:** `gitleaks` (full history) 0 leaks, `bandit` 0 issues, `pip-audit` no known vulnerabilities found, `npm audit --audit-level=high` 0 vulnerabilities, GitHub CI (incl. Docker + Trivy) green, CodeQL (Python + JS/TS) green.
+- **Findings:** no findings from these checks.
