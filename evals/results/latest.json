@@ -34,5 +34,14 @@
     "citation_validity": true,
     "clean_false_positive_rate": true
   },
-  "failing_cases": []
+  "failing_cases": [],
+  "retrieval": {
+    "total_questions": 7,
+    "top_k": 5,
+    "target_hit_at_5": 0.8,
+    "bm25_hit_at_5": 0.8571,
+    "dense_hit_at_5": 1.0,
+    "hybrid_hit_at_5": 1.0,
+    "failures": []
+  }
 }

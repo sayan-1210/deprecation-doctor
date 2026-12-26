@@ -1,0 +1,7 @@
+{"id":"ask-pyd-01","library":"pydantic","version":"2.10.6","question":"What replaces BaseModel.dict() in Pydantic v2?","expected_terms":["model_dump"]}
+{"id":"ask-pyd-02","library":"pydantic","version":"2.10.6","question":"How do I migrate @validator decorators?","expected_terms":["field_validator"]}
+{"id":"ask-pyd-03","library":"pydantic","version":"2.10.6","question":"What replaced class Config orm_mode = True?","expected_terms":["from_attributes"]}
+{"id":"ask-pyd-04","library":"pydantic","version":"2.10.6","question":"Why does Field(regex=...) fail in Pydantic v2?","expected_terms":["pattern"]}
+{"id":"ask-pyd-05","library":"pydantic","version":"2.10.6","question":"What should I use instead of parse_obj and from_orm?","expected_terms":["model_validate"]}
+{"id":"ask-pyd-06","library":"pydantic","version":"2.10.6","question":"What replaces allow_mutation in Field?","expected_terms":["frozen"]}
+{"id":"ask-pyd-07","library":"pydantic","version":"2.10.6","question":"How do I migrate __root__ custom root models?","expected_terms":["RootModel"]}
