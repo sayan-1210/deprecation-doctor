@@ -1,0 +1,9 @@
+.git
+.env
+.env.*
+.venv
+node_modules
+frontend/dist
+downloads
+**/__pycache__
+.agents

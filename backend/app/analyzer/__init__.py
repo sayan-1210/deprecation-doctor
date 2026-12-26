@@ -1,0 +1,1 @@
+"""Static AST analyzer package."""

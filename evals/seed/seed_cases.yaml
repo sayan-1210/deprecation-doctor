@@ -1,0 +1,12 @@
+# Starting cases. VERIFY each against official docs before adding to golden.jsonl.
+- {library: pydantic, code: "user.dict()  # user is a BaseModel", symbol: BaseModel.dict, deprecated: "2.0", replacement: model_dump}
+- {library: pydantic, code: "User.parse_obj(data)", symbol: BaseModel.parse_obj, deprecated: "2.0", replacement: model_validate}
+- {library: pydantic, code: "from pydantic import validator", symbol: validator, deprecated: "2.0", replacement: field_validator}
+- {library: pandas, code: "df.append(row)", symbol: DataFrame.append, deprecated: "1.4", removed: "2.0", replacement: pandas.concat}
+- {library: pandas, code: "df.iteritems()", symbol: DataFrame.iteritems, deprecated: "1.5", removed: "2.0", replacement: DataFrame.items}
+- {library: pandas, code: "df.applymap(f)", symbol: DataFrame.applymap, deprecated: "2.1", replacement: DataFrame.map}
+- {library: numpy, code: "np.float(1)", symbol: numpy.float, deprecated: "1.20", removed: "1.24", replacement: float}
+- {library: numpy, code: "np.product(a)", symbol: numpy.product, deprecated: "1.25", removed: "2.0", replacement: numpy.prod}
+- {library: numpy, code: "np.NaN", symbol: numpy.NaN, removed: "2.0", replacement: numpy.nan}
+- {library: sqlalchemy, code: "engine.execute('select 1')", symbol: Engine.execute, removed: "2.0", replacement: Connection.execute}
+- {library: sqlalchemy, code: "session.query(User).get(1)", symbol: Query.get, legacy: "2.0", replacement: Session.get}
