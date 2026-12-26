@@ -22,3 +22,8 @@ Entries are appended after every roadmap phase, before every release, and after 
 - **Findings:** no findings from these checks (2680 LOC scanned by bandit; 0 issues; 0 leaks in staged files).
 - **Threat model notes:** T9 (parameterised queries, `?mode=ro` read-only SQLite), T10 (strict HTTPS allowlist with per-hop redirect validation), T11 (wheels only, PyPI SHA-256 verification, zip-slip/symlink/size guards, no install/import), T14 (verbatim evidence substring check; 50/50 Pydantic override quotes verified against fetched official migration guide).
 - **Severity / fix / test:** None required.
+
+## Phase 3 (2026-12-26)
+- **Tools run:** `gitleaks git --pre-commit --staged`, `bandit -r backend/app ingest -c pyproject.toml`
+- **Findings:** no findings from these checks (2680 LOC scanned by bandit; 0 issues; 0 leaks in staged files).
+- **Threat model notes:** Golden set includes prompt-injection comment case (`pyd-20`); verified detection ignores comment instructions. CI now runs key-free detection evals (`--fail-on-miss`).

@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T12:13:14.001323+00:00",
+  "commit": "58c457a",
+  "total_cases": 20,
+  "libraries": [
+    "pydantic"
+  ],
+  "counts": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "clean_total": 7
+  },
+  "metrics": {
+    "detection_precision": 1.0,
+    "detection_recall": 1.0,
+    "replacement_accuracy": 1.0,
+    "citation_validity": 1.0,
+    "clean_false_positive_rate": 0.0
+  },
+  "targets": {
+    "detection_precision": 0.95,
+    "detection_recall": 0.85,
+    "replacement_accuracy": 0.9,
+    "citation_validity": 1.0,
+    "clean_false_positive_rate": 0.05
+  },
+  "passed": true,
+  "checks": {
+    "detection_precision": true,
+    "detection_recall": true,
+    "replacement_accuracy": true,
+    "citation_validity": true,
+    "clean_false_positive_rate": true
+  },
+  "failing_cases": []
+}
