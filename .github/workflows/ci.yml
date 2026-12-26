@@ -1,0 +1,89 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    name: Backend lint, types, tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: true
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: uv sync --frozen --group dev --group ingest
+      - name: Ruff lint
+        run: uv run ruff check backend ingest evals tasks.py
+      - name: Ruff format check
+        run: uv run ruff format --check backend ingest evals tasks.py
+      - name: Mypy strict
+        run: uv run mypy --strict backend/app
+      - name: Pytest with coverage
+        run: uv run pytest --cov=app --cov-report=term-missing
+      - name: Bandit scan
+        run: uv run bandit -r backend/app ingest -c pyproject.toml
+      - name: pip-audit
+        run: uv run pip-audit
+
+  frontend:
+    name: Frontend lint, types, tests, build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+      - name: Check frontend checks
+        run: |
+          if [ -f frontend/package-lock.json ]; then
+            cd frontend
+            npm ci
+            npm run lint
+            npm run typecheck
+            npm run test
+            npm run build
+            npm audit --audit-level=high
+          else
+            echo "frontend not scaffolded yet; skipping."
+          fi
+
+  gitleaks:
+    name: Secret scan (gitleaks)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@e0c47f4f8be36e29cdc102c57e68cb5cbf0e8d1e # v3.0.0
+        env:
+          GITLEAKS_ENABLE_SUMMARY: "true"
+
+  docker:
+    name: Docker build and Trivy scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Build image
+        run: docker build -t deprecation-doctor:ci .
+      - name: Trivy scan (fail on fixable high/critical)
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          image-ref: deprecation-doctor:ci
+          format: table
+          exit-code: "1"
+          ignore-unfixed: true
+          severity: HIGH,CRITICAL

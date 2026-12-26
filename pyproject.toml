@@ -1,0 +1,87 @@
+[project]
+name = "deprecation-doctor"
+version = "0.1.0"
+description = "Static Python deprecation checker backed by a verified symbol graph and hybrid SQLite retrieval."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0,<1.0.0",
+    "google-genai>=1.0.0,<2.0.0",
+    "httpx>=0.28.0,<1.0.0",
+    "numpy>=2.0.0,<3.0.0",
+    "packaging>=24.0,<27.0",
+    "pydantic>=2.10.0,<3.0.0",
+    "uvicorn>=0.34.0,<1.0.0",
+]
+
+[dependency-groups]
+ingest = [
+    "griffe>=1.5.0,<2.0.0",
+    "pyyaml>=6.0.2,<7.0.0",
+]
+dev = [
+    "bandit>=1.8.0,<2.0.0",
+    "mypy>=1.14.0,<2.0.0",
+    "pip-audit>=2.8.0,<3.0.0",
+    "pytest>=8.3.0,<10.0.0",
+    "pytest-cov>=6.0.0,<8.0.0",
+    "ruff>=0.9.0,<1.0.0",
+    "types-pyyaml>=6.0.12,<7.0.0",
+]
+
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["backend/app"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["backend", "ingest", "evals"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "N", "SIM", "RUF"]
+ignore = []
+
+[tool.ruff.lint.per-file-ignores]
+"backend/tests/**/*.py" = ["S101", "S105", "S106"]
+"tests/**/*.py" = ["S101"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+mypy_path = "backend"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+disallow_any_generics = true
+
+[[tool.mypy.overrides]]
+module = ["google.*", "griffe.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = ["backend", "."]
+filterwarnings = [
+    "error::DeprecationWarning",
+]
+markers = [
+    "live: tests that call external network APIs or live URLs (skipped by default)",
+]
+addopts = "-m 'not live'"
+
+[tool.coverage.run]
+source = ["backend/app"]
+omit = ["backend/app/__init__.py"]
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 85
+
+[tool.bandit]
+exclude_dirs = ["backend/tests", ".venv"]
+skips = []

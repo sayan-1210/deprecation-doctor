@@ -1,0 +1,34 @@
+# Progress
+
+## Current phase
+0 (complete — pushing to GitHub and verifying CI; next: Phase 1)
+
+## Tasks
+- [x] Phase 0
+- [ ] Phase 1
+- [ ] Phase 2
+- [ ] Phase 3
+- [ ] Phase 4
+- [ ] Phase 5
+- [ ] Phase 6
+- [ ] Phase 7
+- [ ] Phase 8
+- [ ] Phase 9
+
+## Needs me
+(none yet — will note Render Blueprint step in Phase 8)
+
+## Environment check
+- `git`: 2.42.0.windows.2 (`user.name=sayan-1210`, `user.email=sayanpaul.8924@gmail.com`)
+- `gh`: Plugin wrapper (`gh.cmd`) fails with missing `Get-FileHash`; system `C:\Program Files\GitHub CLI\gh.exe` v2.38.0 is installed and authenticated as `sayan-1210` (scopes: `gist, read:org, repo, workflow`)
+- `python`: 3.12.1 (`sqlite3` 3.43.1 with FTS5 OK)
+- `uv`: not installed yet (will install)
+- `node`: v20.12.1, `npm`: 10.3.0
+- `make`: not installed (providing `tasks.py` alongside `Makefile`)
+- `docker`: not installed locally (Docker build & Trivy will run in CI)
+- `gitleaks`: not installed locally (will try to install or run in CI)
+- `.env` keys present: `GEMINI_API_KEY` (set), `LLM_MODEL` (set), `LLM_FALLBACK_MODEL` (set), `EMBEDDING_MODEL` (set), `DAILY_LLM_LIMIT` (set), `LIVE_URL` (empty); `QDRANT_URL` and `QDRANT_API_KEY` being removed per override.
+
+## Log
+- 2026-12-26: Read all spec docs, checked tools and `.env` variable names, applied Qdrant-to-SQLite override to docs and config.
+- 2026-12-26: Phase 0 complete. `uv` 0.14.0 installed, `gitleaks` 8.30.1 installed, 72 Python packages locked in `uv.lock`. Quality gate: `ruff check` OK, `ruff format --check` OK (15 files), `mypy --strict backend/app` OK (9 files), `pytest` 3 passed / 97.06% coverage. Security audit: `gitleaks` staged scan 0 leaks, `bandit` 0 findings, `pip-audit` no findings. (Frontend build, `npm audit`, and `trivy` skipped until scaffold/CI.)
