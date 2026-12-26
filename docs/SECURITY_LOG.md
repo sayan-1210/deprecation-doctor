@@ -8,3 +8,10 @@ Entries are appended after every roadmap phase, before every release, and after 
 - **Findings:** no findings from these checks (108 LOC scanned by bandit; 0 leaks in staged files; `pip-audit` reported no known vulnerabilities across resolved dependencies; local package `deprecation-doctor` skipped as not on PyPI).
 - **Threat model notes:** CSP, HSTS, X-Content-Type-Options, Referrer-Policy, and disabled `/docs` `/openapi.json` `/redoc` in production are implemented and unit-tested. CI Actions pinned to commit SHAs with `permissions: contents: read`.
 - **Severity / fix / test:** None required in Phase 0.
+
+## Phase 1 (2026-12-26)
+- **Tools run:** `gitleaks git --pre-commit --staged`, `bandit -r backend/app ingest -c pyproject.toml`
+- **Skipped (not yet applicable):** `npm audit` (frontend pending), `trivy` (runs in CI), `pip-audit` (no dependency changes since Phase 0), `pytest backend/tests/security` (Phase 5)
+- **Findings:** no findings from these checks (1018 LOC scanned by bandit; 0 issues).
+- **Threat model notes:** T1 (`ast.parse` only, no exec/eval/import/subprocess) and T2 (length, AST node count, nesting depth, null-byte, `RecursionError`/`MemoryError`/`ValueError` guards) implemented and unit-tested.
+- **Severity / fix / test:** None required. Also fixed CI `gitleaks-action` (`GITHUB_TOKEN`), `frontend/.gitkeep` for Docker build, and deferred CodeQL `javascript-typescript` until Phase 6.
