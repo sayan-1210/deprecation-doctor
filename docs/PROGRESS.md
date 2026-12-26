@@ -1,11 +1,11 @@
 # Progress
 
 ## Current phase
-0 (complete — pushing to GitHub and verifying CI; next: Phase 1)
+1 (complete — next: Phase 2 Graph (pydantic), ingest, CLI)
 
 ## Tasks
 - [x] Phase 0
-- [ ] Phase 1
+- [x] Phase 1
 - [ ] Phase 2
 - [ ] Phase 3
 - [ ] Phase 4
@@ -31,4 +31,5 @@
 
 ## Log
 - 2026-12-26: Read all spec docs, checked tools and `.env` variable names, applied Qdrant-to-SQLite override to docs and config.
-- 2026-12-26: Phase 0 complete. `uv` 0.14.0 installed, `gitleaks` 8.30.1 installed, 72 Python packages locked in `uv.lock`. Quality gate: `ruff check` OK, `ruff format --check` OK (15 files), `mypy --strict backend/app` OK (9 files), `pytest` 3 passed / 97.06% coverage. Security audit: `gitleaks` staged scan 0 leaks, `bandit` 0 findings, `pip-audit` no findings. (Frontend build, `npm audit`, and `trivy` skipped until scaffold/CI.)
+- 2026-12-26: Phase 0 complete. `uv` 0.14.0 installed, `gitleaks` 8.30.1 installed, 72 Python packages locked in `uv.lock`. Quality gate: `ruff check` OK, `ruff format --check` OK (15 files), `mypy --strict backend/app` OK (9 files), `pytest` 3 passed / 97.06% coverage. Security audit: `gitleaks` staged scan 0 leaks, `bandit` 0 findings, `pip-audit` no findings. Repo created at `https://github.com/sayan-1210/deprecation-doctor`.
+- 2026-12-26: Phase 1 complete. Implemented static AST analyzer (`backend/app/analyzer/`) and version status rule (`backend/app/graph/status.py`). Quality gate: `ruff check` OK, `ruff format --check` OK (22 files), `mypy --strict backend/app` OK (14 files), `pytest` 23 passed / 95.29% total coverage (`ast_analyzer.py` 94%, `status.py` 100%). Security audit: `bandit` 0 findings (1018 LOC). Also fixed CI gitleaks `GITHUB_TOKEN`, added `frontend/.gitkeep` for Docker, and scoped CodeQL to Python until Phase 6.
