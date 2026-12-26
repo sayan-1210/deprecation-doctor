@@ -38,3 +38,8 @@ Entries are appended after every roadmap phase, before every release, and after 
 - **Findings:** no findings from these checks (4221 LOC scanned by bandit; 0 issues; 0 leaks in staged files).
 - **Threat model review (T1-T15):** T1-T11, T14, T15 each have automated tests in `backend/tests/security/test_threat_model.py`. T12 covered by `uv.lock`, `dependabot.yml`, `pip-audit`, SHA-pinned Actions; T13 covered by `permissions: contents: read` in CI workflows.
 - **Note on T6:** `extract_client_ip` trusts the rightmost `X-Forwarded-For` entry appended by Render's reverse proxy. Will verify live Render proxy behavior in Phase 8.
+
+## Phase 6 (2026-12-26)
+- **Tools run:** `gitleaks git --pre-commit --staged`, `bandit -r backend/app ingest -c pyproject.toml`, `npm audit --audit-level=high` (230 packages)
+- **Findings:** no findings from these checks (4225 LOC scanned by bandit; 0 issues; `npm audit` found 0 vulnerabilities after upgrading `vitest` to `4.1.12` and replacing `jsdom` with `happy-dom` to resolve initial `parse5`/`tinypool`/`@vitest/mocker` advisories).
+- **Threat model notes:** T4 (no `dangerouslySetInnerHTML`, React text rendering tested with `<script>` payload, `safeExternalUrl` enforces `https://` on citation links). Re-enabled CodeQL `javascript-typescript`.
