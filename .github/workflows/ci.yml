@@ -34,6 +34,8 @@ jobs:
         run: uv run mypy --strict backend/app
       - name: Pytest with coverage
         run: uv run pytest --cov=app --cov-report=term-missing
+      - name: Detection evals (no keys)
+        run: uv run python -m evals.runner --fail-on-miss --no-write
       - name: Bandit scan
         run: uv run bandit -r backend/app ingest -c pyproject.toml
       - name: pip-audit
