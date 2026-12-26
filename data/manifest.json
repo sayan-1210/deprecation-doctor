@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-12-26T12:10:31.540518+00:00",
+  "models": {
+    "llm_model": "gemini-3.1-flash-lite",
+    "llm_fallback_model": "gemini-3.8-flash",
+    "embedding_model": "gemini-embedding-2",
+    "embedding_dim": 768
+  },
+  "retrieval": {
+    "backend": "sqlite-fts5-numpy-rrf",
+    "db": "data/retrieval.db"
+  },
+  "libraries": {
+    "pydantic": {
+      "versions": [
+        "1.10.27",
+        "2.6.4",
+        "2.7.4",
+        "2.8.2",
+        "2.9.2",
+        "2.10.6",
+        "2.11.10",
+        "2.12.5",
+        "2.13.5",
+        "2.14.4"
+      ],
+      "latest": "2.14.4",
+      "sources": [
+        {
+          "url": "https://pydantic.dev/docs/validation/latest/get-started/migration/",
+          "title": "Pydantic V2 Migration Guide",
+          "sha256": "4ac3de0b8a1be1f1e2da7a6654b522b770562214de2d6f2c0a1cf7a5e5c92540"
+        }
+      ],
+      "wheel_sha256": {
+        "1.10.27": "d714c3df0db634a6720abdc204d7b3bfc6c62d4ef7b4f9dcd64b37c29187a058",
+        "2.14.4": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc"
+      }
+    }
+  },
+  "graph_counts": {
+    "pydantic": {
+      "symbols": 74,
+      "edges": 102
+    }
+  }
+}

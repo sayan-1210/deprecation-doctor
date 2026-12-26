@@ -1,12 +1,12 @@
 # Progress
 
 ## Current phase
-1 (complete — next: Phase 2 Graph (pydantic), ingest, CLI)
+2 (complete — next: Phase 3 Eval harness and pydantic golden set)
 
 ## Tasks
 - [x] Phase 0
 - [x] Phase 1
-- [ ] Phase 2
+- [x] Phase 2
 - [ ] Phase 3
 - [ ] Phase 4
 - [ ] Phase 5
@@ -33,3 +33,4 @@
 - 2026-12-26: Read all spec docs, checked tools and `.env` variable names, applied Qdrant-to-SQLite override to docs and config.
 - 2026-12-26: Phase 0 complete. `uv` 0.14.0 installed, `gitleaks` 8.30.1 installed, 72 Python packages locked in `uv.lock`. Quality gate: `ruff check` OK, `ruff format --check` OK (15 files), `mypy --strict backend/app` OK (9 files), `pytest` 3 passed / 97.06% coverage. Security audit: `gitleaks` staged scan 0 leaks, `bandit` 0 findings, `pip-audit` no findings. Repo created at `https://github.com/sayan-1210/deprecation-doctor`.
 - 2026-12-26: Phase 1 complete. Implemented static AST analyzer (`backend/app/analyzer/`) and version status rule (`backend/app/graph/status.py`). Quality gate: `ruff check` OK, `ruff format --check` OK (22 files), `mypy --strict backend/app` OK (14 files), `pytest` 23 passed / 95.29% total coverage (`ast_analyzer.py` 94%, `status.py` 100%). Security audit: `bandit` 0 findings (1018 LOC). Also fixed CI gitleaks `GITHUB_TOKEN`, added `frontend/.gitkeep` for Docker, and scoped CodeQL to Python until Phase 6.
+- 2026-12-26: Phase 2 complete. Built read-only `GraphStore`, `python -m app.cli check`, and offline `ingest/` pipeline (allowlist, safe wheel downloader, AST source markers, Griffe static diff, HTML-to-Markdown doc fetcher, verbatim quote verifier, atomic merge). Ingested Pydantic: 74 symbols, 102 edges (50 verified override edges, 0 rejected, 730 raw static wheel facts). All Pydantic seed cases detected by CLI. Quality gate: `ruff` OK, `mypy --strict` OK (16 files), `pytest` 30 passed / 93.87% coverage (`store.py` 94%). Security audit: `bandit` 0 issues (2680 LOC).

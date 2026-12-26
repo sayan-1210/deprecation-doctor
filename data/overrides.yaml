@@ -1,0 +1,228 @@
+# Manually verified lifecycle facts from official documentation.
+# Every quote MUST appear verbatim in the fetched source_url document.
+overrides:
+  # --- Pydantic V2 (verified against official Pydantic V2 Migration Guide) ---
+  - library: pydantic
+    symbol: pydantic.BaseModel.dict
+    kind: method
+    deprecated_in: "2.0"
+    replacement: model_dump
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`dict()` | `model_dump()`"
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.json
+    kind: method
+    deprecated_in: "2.0"
+    replacement: model_dump_json
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`json()` | `model_dump_json()`"
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.parse_obj
+    kind: method
+    deprecated_in: "2.0"
+    replacement: model_validate
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`parse_obj()` | `model_validate()`"
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.parse_raw
+    kind: method
+    deprecated_in: "2.0"
+    replacement: model_validate_json
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "In particular, `parse_raw` and `parse_file` are now deprecated. In Pydantic V2, `model_validate_json` works like `parse_raw`."
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.parse_file
+    kind: method
+    deprecated_in: "2.0"
+    replacement: model_validate
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "In particular, `parse_raw` and `parse_file` are now deprecated."
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.from_orm
+    kind: method
+    deprecated_in: "2.0"
+    replacement: model_validate
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "The `from_orm` method has been deprecated; you can now just use `model_validate`"
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.schema
+    kind: method
+    deprecated_in: "2.0"
+    replacement: model_json_schema
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`json_schema()` | `model_json_schema()`"
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.copy
+    kind: method
+    deprecated_in: "2.0"
+    replacement: model_copy
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`copy()` | `model_copy()`"
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.construct
+    kind: method
+    deprecated_in: "2.0"
+    replacement: model_construct
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`construct()` | `model_construct()`"
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.update_forward_refs
+    kind: method
+    deprecated_in: "2.0"
+    replacement: model_rebuild
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`update_forward_refs()` | `model_rebuild()`"
+
+  - library: pydantic
+    symbol: pydantic.validator
+    kind: function
+    deprecated_in: "2.0"
+    replacement: field_validator
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`@validator` has been deprecated, and should be replaced with `@field_validator`"
+
+  - library: pydantic
+    symbol: pydantic.root_validator
+    kind: function
+    deprecated_in: "2.0"
+    replacement: model_validator
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`@validator` and `@root_validator` are deprecated"
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.Config
+    kind: attribute
+    deprecated_in: "2.0"
+    replacement: model_config = ConfigDict(...)
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "The Pydantic V1 behavior to create a class called `Config` in the namespace of the parent `BaseModel` subclass is now deprecated."
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.Config.orm_mode
+    kind: attribute
+    removed_in: "2.0"
+    replacement: from_attributes
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`orm_mode` → `from_attributes`"
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.Config.allow_mutation
+    kind: attribute
+    removed_in: "2.0"
+    replacement: frozen
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`allow_mutation` (use `frozen` instead)"
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.Config.schema_extra
+    kind: attribute
+    removed_in: "2.0"
+    replacement: json_schema_extra
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`schema_extra` → `json_schema_extra`"
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.Config.validate_all
+    kind: attribute
+    removed_in: "2.0"
+    replacement: validate_default
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`validate_all` → `validate_default`"
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.Config.anystr_lower
+    kind: attribute
+    removed_in: "2.0"
+    replacement: str_to_lower
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`anystr_lower` → `str_to_lower`"
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.Config.anystr_upper
+    kind: attribute
+    removed_in: "2.0"
+    replacement: str_to_upper
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`anystr_upper` → `str_to_upper`"
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.Config.anystr_strip_whitespace
+    kind: attribute
+    removed_in: "2.0"
+    replacement: str_strip_whitespace
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`anystr_strip_whitespace` → `str_strip_whitespace`"
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.Config.min_anystr_length
+    kind: attribute
+    removed_in: "2.0"
+    replacement: str_min_length
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`min_anystr_length` → `str_min_length`"
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.Config.max_anystr_length
+    kind: attribute
+    removed_in: "2.0"
+    replacement: str_max_length
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`max_anystr_length` → `str_max_length`"
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.Config.keep_untouched
+    kind: attribute
+    removed_in: "2.0"
+    replacement: ignored_types
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`keep_untouched` → `ignored_types`"
+
+  - library: pydantic
+    symbol: pydantic.BaseModel.Config.smart_union
+    kind: attribute
+    removed_in: "2.0"
+    replacement: union_mode='smart'
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`smart_union` - the default `union_mode` in Pydantic V2 is `'smart'`."
+
+  - library: pydantic
+    symbol: pydantic.Field.regex
+    kind: parameter
+    removed_in: "2.0"
+    replacement: pattern
+    source_url: https://pydantic.dev/docs/validation/latest/get-started/migration/
+    source_title: Pydantic V2 Migration Guide
+    quote: "`regex` (use `pattern` instead)"
