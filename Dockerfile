@@ -6,14 +6,14 @@ COPY frontend/ ./
 RUN if [ -f package-lock.json ]; then npm ci && npm run build; else mkdir -p dist; fi
 
 # Stage 2: Install locked Python runtime dependencies
-FROM python:3.12-slim AS python-builder
+FROM python:3.15-slim AS python-builder
 COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /usr/local/bin/uv
 WORKDIR /app
 COPY pyproject.toml uv.lock ./
 RUN uv sync --frozen --no-dev --no-install-project
 
 # Stage 3: Minimal non-root runtime image
-FROM python:3.12-slim AS runtime
+FROM python:3.15-slim AS runtime
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     APP_ENV=production \
